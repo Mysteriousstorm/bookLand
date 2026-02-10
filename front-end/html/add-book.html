@@ -1,0 +1,73 @@
+    <!-- Add-book.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/home.css">
+</head>
+
+<body>
+    <div class="f-outer">
+        <div class="header flx">
+            <div class="logo">
+                <a href="./home.html">
+                    <p class="logo-txt">BookLand</p>
+
+                </a>
+            </div>
+
+        </div>
+        <div class="backArrow left flx">
+            <a href="./home.html">
+
+        </div>
+
+        <div class="form-mid flx">
+
+
+
+
+            </a>
+            <h2 class="hh2">Add Book</h2>
+
+
+            <input type="text" id="book-img" class="ipfield" placeholder="Enter link of Book image after books/">
+
+            <input type="text" id="bookFile" placeholder="Enter link of Book file After file/" class="ipfield">
+
+
+            <input type="text" placeholder="Enter Book Name" id="genre-name" class="ipfield agtxt bookname">
+            <input type="text" placeholder="Enter Author Name" id="genre-name" class="ipfield agtxt authName">
+            <input list="genres" placeholder="Select genre" class="ipfield genrename">
+
+            <datalist id="genres">
+                <option value="Anime">
+                <option value="Adventure">
+                <option value="History">
+                <option value="Fantasy">
+                <option value="Romance">
+            </datalist>
+
+
+
+            
+
+                <button class="login  mid-lib bookAdd">Add</button>
+                <button onclick="localStorage.removeItem('genres')" class="clear">
+                    Clear Genres
+                </button>
+           
+
+
+
+
+        </div>
+    </div>
+</body>
+<script src="../js/home.js"></script>
+
+</html>
