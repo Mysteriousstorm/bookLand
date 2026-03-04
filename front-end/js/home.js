@@ -48,10 +48,12 @@ if(add){
 
 // append each genre
 let ul = document.querySelector('.g-ul');
+if(ul){
 let genres = JSON.parse(localStorage.getItem('genres'))||[];
 genres.forEach(genre => {
     append(genre.img,genre.gname);
 });
+}
 
 function append(img,name){
     let li = document.createElement('li');
